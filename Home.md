@@ -4,6 +4,7 @@
 **ΜΑΘΗΜΑ: ΜΗΧΑΝΙΚΗ ΛΟΓΙΣΜΙΚΟΥ ΓΙΑ ΔΙΑΔΙΚΤΥΑΚΕΣ ΕΦΑΡΜΟΓΕΣ**
 
 **Καλωσήρθατε στη σελίδα της ομάδας:**
+[Η ομάδα μας](https://github.com/AthKout2025/Ergasia-Mixaniki-Loyismikou-2025/wiki/%CE%97-%CE%BF%CE%BC%CE%AC%CE%B4%CE%B1-%CE%BC%CE%B1%CF%82)
 
 [ΚΑΡΑΓΙΑΝΝΗ ΕΛΕΝΗ](https://github.com/elenakara94)
 
