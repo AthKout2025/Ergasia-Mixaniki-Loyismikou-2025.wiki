@@ -7,4 +7,4 @@
 
 [Η ομάδα μας](https://github.com/AthKout2025/Ergasia-Mixaniki-Loyismikou-2025/wiki/%CE%97-%CE%BF%CE%BC%CE%AC%CE%B4%CE%B1-%CE%BC%CE%B1%CF%82)
 
-[Οι συναντήσεις μας](url)
+[Οι συναντήσεις μας](https://github.com/AthKout2025/Ergasia-Mixaniki-Loyismikou-2025/wiki/%CE%9F%CE%B9-%CF%83%CF%85%CE%BD%CE%B1%CE%BD%CF%84%CE%AE%CF%83%CE%B5%CE%B9%CF%82-%CE%BC%CE%B1%CF%82)
